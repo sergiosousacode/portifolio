@@ -7,7 +7,7 @@ Portfólio pessoal desenvolvido para apresentar projetos, habilidades e experiê
 - Layout renovado com visual mais atual
 - Modo dark com persistência no navegador
 - Estrutura responsiva para desktop, tablet e mobile
-- Seção de projetos renderizada por JavaScript para facilitar novas inclusões
+- Projetos disponíveis no HTML mesmo com JavaScript desativado
 
 ## Preview
 
@@ -28,17 +28,7 @@ Portfólio pessoal desenvolvido para apresentar projetos, habilidades e experiê
 
 ## Como editar os projetos
 
-Os cards da seção de projetos são gerados em `assets/script/script.js`.
-
-Para adicionar um novo projeto, basta inserir mais um objeto no array `projects` com:
-
-- `title`
-- `image`
-- `alt`
-- `description`
-- `demo`
-- `repo`
-- `tags`
+Os cards ficam na seção `#projetos` do arquivo `index.html`. Para incluir um projeto, copie um `article.project-card` e atualize imagem (com texto alternativo), título, descrição, tecnologias e links.
 
 ## Como visualizar localmente
 
