@@ -1,141 +1,30 @@
-@media (max-width: 1100px) {
-    .site-header {
-        top: 0.75rem;
+@media (max-width: 55rem) {
+    .header-inner .brand {
+        margin-inline-end: auto;
+    }
+
+    .header-inner nav {
+        order: 1;
+        flex-basis: 100%;
+    }
+
+    .header-inner nav ul {
         flex-direction: column;
         align-items: stretch;
+        gap: 0;
     }
 
-    nav ul,
-    .header-actions {
-        justify-content: center;
-    }
-
-    .principal-home,
-    .container-sobre,
-    .project-card,
-    .project-card:nth-child(even) {
-        grid-template-columns: 1fr;
-    }
-
-    .project-card:nth-child(even) .project-media {
-        order: initial;
+    .header-inner nav a {
+        display: flex;
     }
 }
 
-@media (max-width: 768px) {
-    .site-header,
-    main,
-    footer {
-        width: min(calc(100% - 1.5rem), var(--container));
-    }
-
-    .site-header {
-        padding: 1rem;
-        border-radius: 20px;
-    }
-
-    .logo {
-        width: 72px;
-        height: 72px;
-    }
-
-    nav ul {
-        gap: 0.9rem;
-    }
-
-    .header-actions,
-    .hero-cta,
-    .project-links {
-        flex-direction: column;
-    }
-
-    .theme-toggle,
-    .btn-cv,
-    .btn-primary,
-    .btn-secondary,
-    .project-links a {
-        width: 100%;
-    }
-
-    .footer-cta {
-        align-items: flex-start;
-        flex-direction: column;
-    }
-
-    .footer-cta-button {
-        width: 100%;
-    }
-
-    .footer-content {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .footer-about {
-        grid-column: 1 / -1;
-    }
-
-    .principal-home,
-    .container-sobre {
-        min-height: auto;
-        gap: 2rem;
-        padding-top: 1.5rem;
-    }
-
-    .skill-item {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .section-experiencia,
-    .section-projetos {
-        padding-inline: 1rem;
-        border-radius: 28px;
-    }
-
-    .project-card,
-    .experiencia {
-        padding: 1.1rem;
-    }
-}
-
-@media (max-width: 480px) {
-    body {
-        font-size: 15px;
-    }
-
-    h1 {
-        font-size: 2.2rem;
-    }
-
-    h2 {
-        font-size: 1.8rem;
-    }
-
-    nav ul {
-        gap: 0.7rem;
-    }
-
-    nav a {
-        font-size: 0.95rem;
-    }
-
-    .skill-item {
+@media (max-width: 44rem) {
+    .hero, .projects-list, .skills-grid {
         grid-template-columns: 1fr;
     }
 
-    .site-footer {
-        border-radius: 26px;
-    }
-
-    .footer-content {
-        grid-template-columns: 1fr;
-    }
-
-    .footer-about {
-        grid-column: auto;
-    }
-
-    .footer-bottom {
-        align-items: flex-start;
-        flex-direction: column;
+    .portrait {
+        width: min(100%, 16rem);
     }
 }

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="O backend oferece importação administrativa, catálogo público, consultas REST e ferramentas MCP."
+    >
+    <title>MCP Farma | Sérgio Sousa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Work+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+    <link rel="stylesheet" href="../assets/styles/reset.css">
+    <link rel="stylesheet" href="../assets/styles/var.css">
+    <link rel="stylesheet" href="../assets/styles/style.css">
+    <link rel="stylesheet" href="../assets/styles/response.css">
+</head>
+<body>
+    <a class="skip-link button" href="#conteudo">Ir para o conteúdo</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="../index.html#inicio">Sérgio Sousa</a>
+            <button class="button menu-toggle" type="button" aria-expanded="false" aria-controls="navegacao" hidden>Menu</button>
+            <nav id="navegacao" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="../index.html#inicio">Início</a></li>
+                    <li><a href="../index.html#projetos">Projetos</a></li>
+                    <li><a href="../index.html#skills">Competências</a></li>
+                    <li><a href="../index.html#sobre-mim">Sobre mim</a></li>
+                    <li><a href="../index.html#experiencias">Experiência</a></li>
+                    <li><a href="../index.html#contatos">Contato</a></li>
+                </ul>
+            </nav>
+            <button class="button theme-toggle" type="button" aria-label="Tema escuro" aria-pressed="false" hidden>
+                <span class="theme-moon" aria-hidden="true">☾</span>
+                <span class="theme-sun" aria-hidden="true">☀︎</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="case-study" id="conteudo" tabindex="-1">
+        <header class="case-intro">
+            <a class="text-link" href="../index.html#projetos">Voltar aos projetos</a>
+            <h1>MCP Farma</h1>
+            <p class="case-status"><span class="project-status">Backend v1.0.0</span></p>
+            <p>O backend oferece importação administrativa, catálogo público, consultas REST e ferramentas MCP.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>Java 21</li><li>Spring Boot</li><li>PostgreSQL</li><li>Flyway</li><li>REST</li><li>MCP</li></ul>
+        </header>
+
+        <section class="card case-section">
+            <h2>Problema e solução</h2>
+            <p>Importar e disponibilizar dados de um catálogo de produtos para consulta.</p>
+            <p>O backend oferece importação administrativa, catálogo público, consultas REST e ferramentas MCP.</p>
+        </section>
+
+        <section class="card case-section">
+            <h2>Arquitetura</h2>
+            <p>As interfaces REST e MCP usam o backend Java com Spring Boot. O PostgreSQL armazena os dados e o Flyway aplica as migrações.</p>
+            <figure>
+                <svg class="architecture-diagram" viewBox="0 0 280 188" role="img" aria-labelledby="diagrama-titulo diagrama-descricao">
+                    <title id="diagrama-titulo">Arquitetura de MCP Farma</title>
+                    <desc id="diagrama-descricao">As interfaces REST e MCP usam o backend Java com Spring Boot. O PostgreSQL armazena os dados e o Flyway aplica as migrações.</desc>
+                    <defs>
+                        <marker id="seta-mcp-farma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                            <path class="diagram-arrow" d="M0 0 10 5 0 10Z"/>
+                        </marker>
+                    </defs>
+                    <path class="diagram-edge" d="M72 48 L110 72" marker-end="url(#seta-mcp-farma)"/>
+                    <path class="diagram-edge" d="M208 48 L170 72" marker-end="url(#seta-mcp-farma)"/>
+                    <path class="diagram-edge" d="M140 108 V140" marker-end="url(#seta-mcp-farma)"/>
+                    <g class="diagram-node">
+                        <rect x="14" y="12" width="116" height="36" rx="8"/>
+                        <text x="72" y="30" text-anchor="middle" dominant-baseline="middle">API REST</text>
+                    </g>
+                    <g class="diagram-node">
+                        <rect x="150" y="12" width="116" height="36" rx="8"/>
+                        <text x="208" y="30" text-anchor="middle" dominant-baseline="middle">MCP</text>
+                    </g>
+                    <g class="diagram-node">
+                        <rect x="65" y="72" width="150" height="36" rx="8"/>
+                        <text x="140" y="90" text-anchor="middle" dominant-baseline="middle">Spring Boot</text>
+                    </g>
+                    <g class="diagram-node">
+                        <rect x="65" y="140" width="150" height="36" rx="8"/>
+                        <text x="140" y="158" text-anchor="middle" dominant-baseline="middle">PostgreSQL · Flyway</text>
+                    </g>
+                </svg>
+            </figure>
+        </section>
+
+        <section class="card case-section">
+            <h2>Funcionalidades implementadas</h2>
+            <ul class="case-features">
+                <li>Consulta de produtos por REST.</li>
+                <li>Catálogo público e importação administrativa.</li>
+                <li>Ferramentas MCP de consulta de produtos.</li>
+            </ul>
+        </section>
+
+        <section class="card case-section">
+            <h2>Evidências técnicas</h2>
+            <p>O repositório tem a tag mcp-farma-backend-v1.0.0, testes versionados e um workflow de CI com PostgreSQL isolado.</p>
+        </section>
+        <nav aria-label="Retorno aos projetos">
+            <a class="button" href="../index.html#projetos">Voltar aos projetos</a>
+        </nav>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>© 2026 Sérgio Sousa</p>
+            <nav aria-label="Navegação do rodapé">
+                <ul>
+                    <li><a href="../index.html#projetos">Projetos</a></li>
+                    <li><a href="../index.html#contatos">Contato</a></li>
+                    <li><a href="#">Voltar ao topo</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="../assets/script/script.js"></script>
+</body>
+</html>

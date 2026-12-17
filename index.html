@@ -5,117 +5,216 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta
         name="description"
-        content="Portfólio de Sérgio Sousa, desenvolvedor front-end com projetos em HTML, CSS, JavaScript e React."
+        content="Portfólio de Sérgio Sousa, desenvolvedor Full Stack com projetos em HTML, CSS, JavaScript e React."
     >
-    <title>Portfólio Sérgio Sousa</title>
+    <title>Sérgio Sousa | Desenvolvedor Full Stack</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Work+Sans:wght@400;500;600;700&display=swap"
         rel="stylesheet"
     >
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
     <link rel="stylesheet" href="./assets/styles/reset.css">
     <link rel="stylesheet" href="./assets/styles/var.css">
     <link rel="stylesheet" href="./assets/styles/style.css">
     <link rel="stylesheet" href="./assets/styles/response.css">
 </head>
 <body>
+    <a class="skip-link button" href="#conteudo">Ir para o conteúdo</a>
     <header class="site-header">
-        <a class="brand" href="#inicio" aria-label="Ir para o topo do portfólio">
-            <img class="logo" src="./assets/image/logo sergio.png" alt="Logo do portfólio de Sérgio Sousa">
-        </a>
-
-        <nav aria-label="Navegação principal">
-            <ul>
-                <li><a href="#inicio">Início</a></li>
-                <li><a href="#sobre-mim">Sobre mim</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#experiencias">Experiências</a></li>
-                <li><a href="#projetos">Projetos</a></li>
-                <li><a href="#contatos">Contato</a></li>
-            </ul>
-        </nav>
-
-        <div class="header-actions">
-            <button class="theme-toggle" type="button" aria-label="Alternar tema" aria-pressed="false">
-                <i class="bi bi-moon-stars"></i>
-                <span>Tema</span>
+        <div class="header-inner">
+            <a class="brand" href="#inicio">Sérgio Sousa</a>
+            <button class="button menu-toggle" type="button" aria-expanded="false" aria-controls="navegacao" hidden>Menu</button>
+            <nav id="navegacao" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#skills">Competências</a></li>
+                    <li><a href="#sobre-mim">Sobre mim</a></li>
+                    <li><a href="#experiencias">Experiência</a></li>
+                    <li><a href="#contatos">Contato</a></li>
+                </ul>
+            </nav>
+            <button class="button theme-toggle" type="button" aria-label="Tema escuro" aria-pressed="false" hidden>
+                <span class="theme-moon" aria-hidden="true">☾</span>
+                <span class="theme-sun" aria-hidden="true">☀︎</span>
             </button>
-            <a href="https://drive.google.com/file/d/1gt5oaa8SvPFnE8T9OrgHiSKrkjnfSxx6/view?usp=drive_link" download class="btn-cv">
-                <span>Baixar CV</span>
-                <i class="bi bi-arrow-bar-down"></i>
-            </a>
         </div>
     </header>
 
-    <main>
-        <section class="principal-home" id="inicio">
-            <div class="apresentation-home">
-                <p class="eyebrow">Desenvolvedor Full Stack no Brasil</p>
-                <h1>Construo interfaces responsivas, práticas e pensadas para pessoas.</h1>
-                <p>
-                    Sou Sérgio Sousa, professor de formação e desenvolvedor front-end em transição consolidada para tecnologia.
-                    Concluí o tecnólogo em Análise e Desenvolvimento de Sistemas pela UNIFATECIE atualmente estou me especializando em Desenvolvimento Web
-                    Full Stack pela UNIESP/João Pessoa. Continuamente me preparo para minha carreira internacional estudando Inglês e Espanhol.
-                </p>
-                <p>
-                    Hoje concentro meu trabalho em criar experiências claras, responsivas e funcionais com HTML, CSS,
-                    JavaScript e React, sempre com foco em evolução contínua atualmente com Java no que gera valor de verdade em cada entrega.
-                </p>
-
-                <div class="hero-cta">
-                    <a class="btn-primary" href="#projetos">Ver projetos</a>
-                    <a class="btn-secondary" href="https://wa.me/+5581994518370?text=Olá, Bom te ver aqui!" target="_blank" rel="noreferrer">
-                        Falar comigo
-                    </a>
+    <main id="conteudo" tabindex="-1">
+        <section class="hero" id="inicio">
+            <div>
+                <h1>Sérgio Sousa <span>Desenvolvedor Full Stack</span></h1>
+                <p>Desenvolvo soluções web completas, da interface à infraestrutura, utilizando tecnologias modernas, APIs REST, bancos de dados e serviços em nuvem.</p>
+                <div class="actions">
+                    <a class="button button-primary" href="#projetos">Ver projetos</a>
+                    <a class="button" href="https://drive.google.com/file/d/1gt5oaa8SvPFnE8T9OrgHiSKrkjnfSxx6/view?usp=drive_link" download>Currículo</a>
+                    <a class="text-link" href="https://wa.me/+5581994518370?text=Olá,%20Bom%20te%20ver%20aqui!" target="_blank" rel="noreferrer">Falar comigo</a>
                 </div>
+                <ul class="tags hero-technologies" aria-label="Tecnologias em destaque">
+                    <li>Java</li>
+                    <li>Spring Boot</li>
+                    <li>Angular</li>
+                    <li>React</li>
+                    <li>PostgreSQL</li>
+                    <li>AWS</li>
+                </ul>
             </div>
+            <img class="portrait" src="./assets/image/perfil-novo.png" alt="Retrato de Sérgio Sousa">
+        </section>
 
-            <div class="image-avatar">
-                <img src="./assets/image/perfil-novo.png" alt="Avatar ilustrado de Sérgio Sousa">
+        <section id="projetos">
+            <div class="section-heading">
+                <h2>Projetos em destaque</h2>
+            </div>
+            <div class="projects-list">
+                <article class="card project-card">
+                    <div class="project-content">
+                        <h3>Ampla TecServ — Assessoria Regulatória</h3>
+                        <p><span class="project-status">Fluxo implementado</span></p>
+                        <p>A aplicação conecta o frontend Angular ao backend Spring Boot, que integra pagamentos e armazenamento de contratos.</p>
+                        <ul class="tags" aria-label="Tecnologias"><li>Angular</li><li>Spring Boot</li><li>PostgreSQL</li><li>InfinitePay</li><li>AWS S3</li></ul>
+                        <div class="actions project-links">
+                            <a href="./projetos/ampla-regulatorio.html" aria-label="Ver estudo de caso de Ampla TecServ — Assessoria Regulatória">Ver estudo de caso</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card project-card">
+                    <div class="project-content">
+                        <h3>Event Experience Builder</h3>
+                        <p><span class="project-status">Versões etiquetadas</span></p>
+                        <p>O Builder converte e valida briefings. O Starter usa os dados preparados para gerar o site estático.</p>
+                        <ul class="tags" aria-label="Tecnologias"><li>Python</li><li>openpyxl</li><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li></ul>
+                        <div class="actions project-links">
+                            <a href="./projetos/event-experience.html" aria-label="Ver estudo de caso de Event Experience Builder">Ver estudo de caso</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card project-card">
+                    <div class="project-content">
+                        <h3>MCP Farma</h3>
+                        <p><span class="project-status">Backend v1.0.0</span></p>
+                        <p>O backend oferece importação administrativa, catálogo público, consultas REST e ferramentas MCP.</p>
+                        <ul class="tags" aria-label="Tecnologias"><li>Java 21</li><li>Spring Boot</li><li>PostgreSQL</li><li>Flyway</li><li>REST</li><li>MCP</li></ul>
+                        <div class="actions project-links">
+                            <a href="./projetos/mcp-farma.html" aria-label="Ver estudo de caso de MCP Farma">Ver estudo de caso</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card project-card">
+                    <div class="project-content">
+                        <h3>Necrópolis</h3>
+                        <p><span class="project-status">MVP em desenvolvimento</span></p>
+                        <p>Uma API REST centraliza os cadastros e persiste os dados em PostgreSQL.</p>
+                        <ul class="tags" aria-label="Tecnologias"><li>Java 21</li><li>Quarkus REST</li><li>PostgreSQL</li><li>Flyway</li></ul>
+                        <div class="actions project-links">
+                            <a href="./projetos/necropolis.html" aria-label="Ver estudo de caso de Necrópolis">Ver estudo de caso</a>
+                        </div>
+                    </div>
+                </article>
             </div>
         </section>
 
-        <section class="section-skills" id="skills">
+        <section class="section-projetos" id="projetos-complementares">
             <div class="section-heading">
-                <p class="eyebrow">Tecnologias</p>
-                <h2>Skills que sustentam meu trabalho no dia a dia</h2>
+                <h2>Projetos complementares</h2>
             </div>
 
-            <div class="container-skills">
-                <div class="skill-item" aria-label="Lista de skills">
-                    <div class="skill-card"><i class="bi bi-filetype-html"></i><span>HTML5</span></div>
-                    <div class="skill-card"><i class="bi bi-filetype-css"></i><span>CSS3</span></div>
-                    <div class="skill-card"><i class="bi bi-filetype-js"></i><span>JavaScript</span></div>
-                    <div class="skill-card"><i class="bi bi-filetype-java"></i><span>Java</span></div>
-                    <div class="skill-card"><i class="bi bi-filetype-jsx"></i><span>React</span></div>
-                    <div class="skill-card"><i class="bi bi-bootstrap"></i><span>Bootstrap</span></div>
-                    <div class="skill-card"><i class="bi bi-git"></i><span>Git</span></div>
-                    <div class="skill-card"><i class="bi bi-github"></i><span>GitHub</span></div>
-                    <div class="skill-card"><i class="bi bi-filetype-json"></i><span>JSON</span></div>
-                    <div class="skill-card"><i class="bi bi-filetype-sql"></i><span>SQL</span></div>
-                    <div class="skill-card"><i class="bi bi-amazon"></i><span>AWS</span></div>
-                    <div class="skill-card"><i class="bi bi-ubuntu"></i><span>Ubuntu</span></div>
-                    <div class="skill-card"><i class="bi bi-microsoft"></i><span>Office</span></div>
-                    <div class="skill-card"><i class="bi bi-windows"></i><span>Windows</span></div>
-                    <div class="skill-card"><i class="bi bi-filetype-sql"></i><span>PostgresSQL</span></div>
-                    <div class="skill-card"><i class="bi bi-filetype-sql"></i><span>MySQL</span></div>
-                </div>
+            <div class="projects-list">
+                <article class="card project-card">
+                    <img class="project-media" src="./assets/image/site_ampla.png" alt="Captura do site institucional da Ampla TecServ" loading="lazy">
+                    <div class="project-content">
+                        <h3>Ampla TecServ — Site institucional</h3>
+                        <p>Site institucional com exportação estática para apresentação dos serviços da Ampla TecServ.</p>
+                        <ul class="tags" aria-label="Tecnologias e tópicos"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li></ul>
+                        <div class="actions project-links">
+                            <a href="https://amplatecserv.com.br/" target="_blank" rel="noreferrer" aria-label="Ver demonstração de Ampla TecServ — Site institucional">Ver demonstração</a>
+                            <a href="https://github.com/sergiosousacode/ampla-tecserv-landing.git" target="_blank" rel="noreferrer" aria-label="Repositório de Ampla TecServ — Site institucional">Repositório</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card project-card">
+                    <img class="project-media" src="./assets/image/projeto_robo.png" alt="Aplicação que filtra e seleciona dados em um PDF" loading="lazy">
+                    <div class="project-content">
+                        <h3>Robo_ANVISA</h3>
+                        <p>Um Projeto de grande utilidade onde podemos extrair dados do PDF da Publicação do DO. Assim podemos gerar um relatório, exportar como csv e exportar como json os dados estraídos para trabalho.</p>
+                        <ul class="tags" aria-label="Tecnologias e tópicos"><li>EXPRESS</li><li>Node</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+                        <div class="actions project-links">
+                            <a href="https://roboanvisa.netlify.app/" target="_blank" rel="noreferrer" aria-label="Ver demonstração de Robo_ANVISA">Ver demonstração</a>
+                            <a href="https://github.com/sergiosousacode/robo_anvisa.git" target="_blank" rel="noreferrer" aria-label="Repositório de Robo_ANVISA">Repositório</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card project-card">
+                    <img class="project-media" src="./assets/image/lista%20de%20compras.png" alt="Tela do projeto Lista de Compras Web" loading="lazy">
+                    <div class="project-content">
+                        <h3>Lista de Compras Web</h3>
+                        <p>Mini aplicação em React criada para organizar itens de compra com interação dinâmica, foco em usabilidade e fluxo simples para o usuário.</p>
+                        <ul class="tags" aria-label="Tecnologias e tópicos"><li>React</li><li>Componentes</li><li>Estado</li><li>UX</li></ul>
+                        <div class="actions project-links">
+                            <a href="https://mp-lista-de-compras-em-react-henna.vercel.app/" target="_blank" rel="noreferrer" aria-label="Ver demonstração de Lista de Compras Web">Ver demonstração</a>
+                            <a href="https://github.com/SergioDevSousa/mp-lista-de-compras-em-react.git" target="_blank" rel="noreferrer" aria-label="Repositório de Lista de Compras Web">Repositório</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card project-card">
+                    <img class="project-media" src="./assets/image/jogo%20da%20advinhacao.png" alt="Tela do projeto Jogo da Adivinhação" loading="lazy">
+                    <div class="project-content">
+                        <h3>Jogo da Adivinhação</h3>
+                        <p>Jogo educativo com HTML, CSS e JavaScript em que o usuário tenta descobrir uma palavra secreta por meio de dicas e feedback a cada tentativa.</p>
+                        <ul class="tags" aria-label="Tecnologias e tópicos"><li>JavaScript</li><li>Lógica</li><li>Interatividade</li><li>Game</li></ul>
+                        <div class="actions project-links">
+                            <a href="https://imersao-alura-wine.vercel.app/" target="_blank" rel="noreferrer" aria-label="Ver demonstração de Jogo da Adivinhação">Ver demonstração</a>
+                            <a href="https://github.com/SergioDevSousa/imersao-alura.git" target="_blank" rel="noreferrer" aria-label="Repositório de Jogo da Adivinhação">Repositório</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card project-card">
+                    <img class="project-media" src="./assets/image/pokedex.png" alt="Tela do projeto Pokedex" loading="lazy">
+                    <div class="project-content">
+                        <h3>Pokedex</h3>
+                        <p>Projeto com consumo de API para listar Pokémons e apresentar detalhes de cada item, reforçando prática com requisições, renderização e interface responsiva.</p>
+                        <ul class="tags" aria-label="Tecnologias e tópicos"><li>API</li><li>JavaScript</li><li>Responsivo</li><li>Dados</li></ul>
+                        <div class="actions project-links">
+                            <a href="https://js-developer-pokedex-beta-vert.vercel.app/" target="_blank" rel="noreferrer" aria-label="Ver demonstração de Pokedex">Ver demonstração</a>
+                            <a href="https://github.com/SergioDevSousa/js-developer-pokedex.git" target="_blank" rel="noreferrer" aria-label="Repositório de Pokedex">Repositório</a>
+                        </div>
+                    </div>
+                </article>
             </div>
+        </section>
+        <section id="skills">
+            <div class="section-heading"><h2>Competências técnicas</h2></div>
+            <div class="skills-grid">
+                <article class="card skill-group">
+                    <h3>Front-end</h3>
+                    <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li><li>Bootstrap</li></ul>
+                </article>
+                <article class="card skill-group">
+                    <h3>Programação e dados</h3>
+                    <ul class="tags"><li>Java</li><li>JSON</li><li>SQL</li><li>PostgreSQL</li><li>MySQL</li></ul>
+                </article>
+                <article class="card skill-group">
+                    <h3>Ferramentas e ambientes</h3>
+                    <ul class="tags"><li>Git</li><li>GitHub</li><li>AWS</li><li>Ubuntu</li><li>Windows</li><li>Office</li></ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="about" id="sobre-mim">
+            <div class="section-heading"><h2>Sobre mim</h2></div>
+            <p>Sou professor de História de formação e fiz a transição para tecnologia pelo desenvolvimento front-end. Tenho especialização em Paisagem para o Turismo no Nordeste do Brasil, concluí Análise e Desenvolvimento de Sistemas pela UNIFATECIE e curso a especialização Full Stack em Desenvolvimento Web pela UNIESP, em João Pessoa.</p>
+            <p>Estudo inglês e espanhol para ampliar minhas possibilidades profissionais. Com este portfólio, compartilho projetos, busco novas conexões e quero contribuir com a comunidade.</p>
         </section>
 
         <section class="section-experiencia" id="experiencias">
             <div class="section-heading">
-                <p class="eyebrow">Trajetória</p>
-                <h2>Experiência profissional e base de atendimento ao cliente</h2>
+                <h2>Experiência e formação</h2>
             </div>
 
-            <article class="experiencia">
-                <div class="cabecalho-esquerdo">
-                    <i class="bi bi-google" aria-hidden="true"></i>
-                    <h3>Revenda de Software | Empreendedor</h3>
-                </div>
+            <article class="card experience">
+                <h3>Revenda de Software | Empreendedor</h3>
                 <span>Janeiro 2014 - Atual</span>
                 <p>
                     Atuo com vendas de software de automação comercial, suporte remoto, instalação, treinamento e migração
@@ -123,21 +222,15 @@
                     de resolver problemas com foco no usuário final.
                 </p>
             </article>
-            <article class="experiencia">
-                <div class="cabecalho-esquerdo">
-                    <i class="bi bi-google" aria-hidden="true"></i>
-                    <h3>Análise e Desenvolvimento de Sistemas | Formação</h3>
-                </div>
+            <article class="card experience">
+                <h3>Análise e Desenvolvimento de Sistemas | Formação</h3>
                 <span>Outubro 2025 - Concluído</span>
                 <p>
                     Desenvolvimento e análise de aplicações, lógica de programação, programação orientada a objetos, desenvolvimento web, estruturas de dados, modelagem e gerenciamento de bancos de dados, engenharia de software e análise de requisitos. Conhecimentos em testes e qualidade de software, redes e segurança, arquitetura de computadores, gestão de projetos de TI e fundamentos de ciência de dados. Capacidade de analisar requisitos, estruturar soluções e desenvolver sistemas seguindo boas práticas de desenvolvimento.
                 </p>
             </article>
-            <article class="experiencia">
-                <div class="cabecalho-esquerdo">
-                    <i class="bi bi-google" aria-hidden="true"></i>
-                    <h3>MBA Full Stack em Desenvolvimento Web | Especialização</h3>
-                </div>
+            <article class="card experience">
+                <h3>MBA Full Stack em Desenvolvimento Web | Especialização</h3>
                 <span>Em andamento</span>
                 <p>
                     Formação prática em desenvolvimento de aplicações web Full Stack, abrangendo arquitetura e design de software, tecnologias front-end e back-end, Spring, microsserviços, Angular, MERN, Cloud Computing, DevOps e automação de testes. Desenvolvimento de projetos com metodologia hands-on, integrando conhecimentos técnicos, gestão, negócios e práticas modernas de engenharia de software.
@@ -145,102 +238,34 @@
             </article>
         </section>
 
-        <section class="sobre" id="sobre-mim">
-            <div class="container-sobre">
-                <div class="image-sobre">
-                    <img src="./assets/image/perfil-novo.png" alt="Foto de perfil de Sérgio Sousa">
-                </div>
-
-                <div class="detail-sobre">
-                    <p class="eyebrow">Sobre mim</p>
-                    <h2>Minha transição para tecnologia foi guiada por constância e prática.</h2>
-                    <p>
-                        Minha transição de carreira veia de Professor de História para Tecnologia, tenho especialidade Latu Senso em Paisagem para o Turismo no NE do Brasil, 
-                        e trouxe dessa jornada dedicação, aprendizado e muita persistência em aprender um novo idioma (Inglês e Espanhol)
-                        Em minha jornada, segui a trilha como Front-End, finalizei meu curso em Análise e Desenvolvimento de Sistemas pela UNIFATECIE
-                        e atualmente estou me Especializando em Full Stack em Desenvolvimento Web pela UNIESP/João Pesso-PB. 
-                    </p>
-                    <p>
-                        Meu objetivo com este portfólio é mostrar projetos e atividades como desenvolvedor, assim como aumentar meu NetWork
-                        apresentando soluções e contribuindo na comunidade.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <section class="section-projetos" id="projetos">
+        <section class="card contact" id="contatos">
             <div class="section-heading">
-                <p class="eyebrow">Portfólio</p>
-                <h2>Projetos selecionados</h2>
-                <p class="section-description">
-                    Uma seleção de trabalhos que mostram minha evolução com interfaces, consumo de dados e componentes interativos.
-                </p>
+                <h2>Contato</h2>
+                <p>Estou disponível para conversar sobre oportunidades, ideias e soluções digitais.</p>
             </div>
-
-            <div class="projects-list" id="projects-list" aria-live="polite"></div>
+            <div class="actions">
+                <a class="button button-primary" href="mailto:devserjao@gmail.com">devserjao@gmail.com</a>
+                <a class="button" href="https://wa.me/5581994518370?text=Olá,%20bom%20te%20ver%20aqui!" target="_blank" rel="noreferrer">WhatsApp</a>
+                <a class="button" href="https://drive.google.com/file/d/1gt5oaa8SvPFnE8T9OrgHiSKrkjnfSxx6/view?usp=drive_link" download>Currículo</a>
+            </div>
+            <div class="actions social-links">
+                <a href="https://github.com/sergiosousacode" target="_blank" rel="noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/sergiosousa-tec/" target="_blank" rel="noreferrer">LinkedIn</a>
+                <a href="https://www.instagram.com/siga_sergio/" target="_blank" rel="noreferrer">Instagram</a>
+            </div>
         </section>
     </main>
 
-    <footer class="site-footer" id="contatos">
-        <div class="footer-cta">
-            <div>
-                <p class="eyebrow">Vamos trabalhar juntos?</p>
-                <h2>Tem um projeto em mente?</h2>
-                <p>Estou disponível para conversar sobre oportunidades, ideias e soluções digitais.</p>
-            </div>
-            <a class="footer-cta-button" href="mailto:devserjao@gmail.com">
-                Iniciar uma conversa
-                <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
-            </a>
-        </div>
-
-        <div class="footer-content">
-            <div class="footer-about">
-                <a class="footer-brand" href="#inicio" aria-label="Voltar ao início">
-                    <img src="./assets/image/logo sergio.png" alt="" aria-hidden="true">
-                    <span>Sérgio Sousa</span>
-                </a>
-                <p>Desenvolvedor Full Stack criando experiências digitais claras, responsivas e funcionais.</p>
-                <span class="footer-availability">
-                    <span aria-hidden="true"></span>
-                    Disponível para novos projetos
-                </span>
-            </div>
-
-            <nav class="footer-nav" aria-label="Navegação do rodapé">
-                <h3>Navegação</h3>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>© 2026 Sérgio Sousa</p>
+            <nav aria-label="Navegação do rodapé">
                 <ul>
-                    <li><a href="#sobre-mim">Sobre mim</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#experiencias">Experiências</a></li>
                     <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#contatos">Contato</a></li>
+                    <li><a href="#">Voltar ao topo</a></li>
                 </ul>
             </nav>
-
-            <div class="footer-contact">
-                <h3>Contato</h3>
-                <a href="mailto:devserjao@gmail.com">
-                    <i class="bi bi-envelope" aria-hidden="true"></i>
-                    devserjao@gmail.com
-                </a>
-                <a href="https://wa.me/5581994518370?text=Olá,%20bom%20te%20ver%20aqui!" target="_blank" rel="noreferrer">
-                    <i class="bi bi-whatsapp" aria-hidden="true"></i>
-                    WhatsApp
-                </a>
-                <div class="footer-social" aria-label="Redes sociais">
-                    <a href="https://www.linkedin.com/in/sergiosousa-tec/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-                    <a href="https://github.com/sergiosousacode" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
-                    <a href="https://www.instagram.com/siga_sergio/" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-                </div>
-            </div>
-        </div>
-
-        <div class="footer-bottom">
-            <p>© 2026 Sérgio Sousa. Feito com dedicação no Brasil.</p>
-            <button class="btn-topo" type="button" onclick="topFunction()" aria-label="Voltar ao topo da página">
-                Voltar ao topo
-                <i class="bi bi-arrow-up" aria-hidden="true"></i>
-            </button>
         </div>
     </footer>
 
