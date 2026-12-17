@@ -16,6 +16,7 @@ function readTheme() {
 function applyTheme(theme) {
     const isDark = theme === "dark";
     document.body.classList.toggle("dark-theme", isDark);
+    themeToggle.setAttribute("aria-label", isDark ? "Ativar tema claro" : "Ativar tema escuro");
     themeToggle.setAttribute("aria-pressed", String(isDark));
 }
 
