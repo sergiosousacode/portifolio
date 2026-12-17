@@ -236,3 +236,71 @@ section { scroll-margin-block-start: 1rem; }
     html { scroll-behavior: auto; }
     .button { transition: none; }
 }
+
+.case-study {
+    max-width: 54rem;
+    gap: clamp(1rem, 3vw, 1.75rem);
+}
+
+.case-intro h1 {
+    font-size: clamp(2.25rem, 6vw, 4rem);
+}
+
+.case-intro p, .case-intro .tags {
+    margin-top: 0.85rem;
+}
+
+.project-status {
+    display: inline-block;
+    padding: 0.15rem 0.55rem;
+    border: 1px solid currentColor;
+    border-radius: 0.4rem;
+    color: var(--accent);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.case-section {
+    padding: clamp(1rem, 4vw, 2rem);
+}
+
+.case-section h2 {
+    font-size: clamp(1.4rem, 4vw, 2rem);
+}
+
+.case-section > :not(h2) {
+    margin-top: 0.65rem;
+}
+
+.case-features {
+    padding-inline-start: 1.25rem;
+    list-style: disc;
+}
+
+.architecture-diagram {
+    display: block;
+    width: min(100%, 22rem);
+    height: auto;
+    margin-inline: auto;
+}
+
+.diagram-edge {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 2;
+}
+
+.diagram-arrow {
+    fill: var(--accent);
+}
+
+.diagram-node rect {
+    fill: var(--bg);
+    stroke: var(--border);
+}
+
+.diagram-node text {
+    fill: var(--text);
+    font-size: 15px;
+}

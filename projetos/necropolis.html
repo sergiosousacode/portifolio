@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Uma API REST centraliza os cadastros e persiste os dados em PostgreSQL."
+    >
+    <title>Necrópolis | Sérgio Sousa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Work+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+    <link rel="stylesheet" href="../assets/styles/reset.css">
+    <link rel="stylesheet" href="../assets/styles/var.css">
+    <link rel="stylesheet" href="../assets/styles/style.css">
+    <link rel="stylesheet" href="../assets/styles/response.css">
+</head>
+<body>
+    <a class="skip-link button" href="#conteudo">Ir para o conteúdo</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="../index.html#inicio">Sérgio Sousa</a>
+            <button class="button menu-toggle" type="button" aria-expanded="false" aria-controls="navegacao" hidden>Menu</button>
+            <nav id="navegacao" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="../index.html#inicio">Início</a></li>
+                    <li><a href="../index.html#projetos">Projetos</a></li>
+                    <li><a href="../index.html#skills">Competências</a></li>
+                    <li><a href="../index.html#sobre-mim">Sobre mim</a></li>
+                    <li><a href="../index.html#experiencias">Experiência</a></li>
+                    <li><a href="../index.html#contatos">Contato</a></li>
+                </ul>
+            </nav>
+            <button class="button theme-toggle" type="button" aria-label="Tema escuro" aria-pressed="false" hidden>
+                <span class="theme-moon" aria-hidden="true">☾</span>
+                <span class="theme-sun" aria-hidden="true">☀︎</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="case-study" id="conteudo" tabindex="-1">
+        <header class="case-intro">
+            <a class="text-link" href="../index.html#projetos">Voltar aos projetos</a>
+            <h1>Necrópolis</h1>
+            <p class="case-status"><span class="project-status">MVP em desenvolvimento</span></p>
+            <p>Uma API REST centraliza os cadastros e persiste os dados em PostgreSQL.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>Java 21</li><li>Quarkus REST</li><li>PostgreSQL</li><li>Flyway</li></ul>
+        </header>
+
+        <section class="card case-section">
+            <h2>Problema e solução</h2>
+            <p>Organizar registros de cemitérios, sua estrutura física e os cadastros de falecidos.</p>
+            <p>Uma API REST centraliza os cadastros e persiste os dados em PostgreSQL.</p>
+        </section>
+
+        <section class="card case-section">
+            <h2>Arquitetura</h2>
+            <p>O backend Java usa Quarkus REST, PostgreSQL e Flyway para as migrações do banco.</p>
+            <figure>
+                <svg class="architecture-diagram" viewBox="0 0 280 180" role="img" aria-labelledby="diagrama-titulo diagrama-descricao">
+                    <title id="diagrama-titulo">Arquitetura de Necrópolis</title>
+                    <desc id="diagrama-descricao">O backend Java usa Quarkus REST, PostgreSQL e Flyway para as migrações do banco.</desc>
+                    <defs>
+                        <marker id="seta-necropolis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                            <path class="diagram-arrow" d="M0 0 10 5 0 10Z"/>
+                        </marker>
+                    </defs>
+                    <path class="diagram-edge" d="M140 48 V72" marker-end="url(#seta-necropolis)"/>
+                    <path class="diagram-edge" d="M140 108 V132" marker-end="url(#seta-necropolis)"/>
+                    <g class="diagram-node">
+                        <rect x="65" y="12" width="150" height="36" rx="8"/>
+                        <text x="140" y="30" text-anchor="middle" dominant-baseline="middle">Cliente da API</text>
+                    </g>
+                    <g class="diagram-node">
+                        <rect x="65" y="72" width="150" height="36" rx="8"/>
+                        <text x="140" y="90" text-anchor="middle" dominant-baseline="middle">Quarkus REST</text>
+                    </g>
+                    <g class="diagram-node">
+                        <rect x="65" y="132" width="150" height="36" rx="8"/>
+                        <text x="140" y="150" text-anchor="middle" dominant-baseline="middle">PostgreSQL · Flyway</text>
+                    </g>
+                </svg>
+            </figure>
+        </section>
+
+        <section class="card case-section">
+            <h2>Funcionalidades implementadas</h2>
+            <ul class="case-features">
+                <li>Cadastros de cemitérios, quadras, lotes e gavetas.</li>
+                <li>Cadastro de falecidos.</li>
+            </ul>
+        </section>
+
+        <section class="card case-section">
+            <h2>Escopo pendente</h2>
+            <p>Fluxo de sepultamento, controle de acesso e testes automatizados permanecem pendentes.</p>
+        </section>
+        <nav aria-label="Retorno aos projetos">
+            <a class="button" href="../index.html#projetos">Voltar aos projetos</a>
+        </nav>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>© 2026 Sérgio Sousa</p>
+            <nav aria-label="Navegação do rodapé">
+                <ul>
+                    <li><a href="../index.html#projetos">Projetos</a></li>
+                    <li><a href="../index.html#contatos">Contato</a></li>
+                    <li><a href="#">Voltar ao topo</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="../assets/script/script.js"></script>
+</body>
+</html>

@@ -65,7 +65,7 @@ document.querySelector(".site-header").addEventListener("keydown", (event) => {
 
 navigation.addEventListener("click", (event) => {
     const link = event.target.closest("a");
-    if (mobileLayout.matches && link) {
+    if (mobileLayout.matches && link?.getAttribute("href").startsWith("#")) {
         const section = document.querySelector(link.hash);
         section.tabIndex = -1;
         section.focus({ preventScroll: true });
